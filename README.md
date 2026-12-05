@@ -157,3 +157,11 @@ Olist-Data-Engineering/
 The project demonstrates an end-to-end data engineering workflow using Microsoft Fabric, including data ingestion, layered transformations, data quality validation, Delta Lake storage and pipeline orchestration.
 
 The resulting Gold tables provide structured data for downstream business analysis and reporting.
+
+## Data Source
+
+This project uses the Brazilian E-Commerce Public Dataset by Olist, available on Kaggle.
+
+**Dataset:** [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+The dataset contains information about orders, customers, products, sellers, payments, reviews, and geolocation.
