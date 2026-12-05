@@ -96,6 +96,10 @@ A Microsoft Fabric Data Pipeline orchestrates six notebooks:
 
 All six notebook activities completed successfully in the end-to-end pipeline execution.
 
+### Successful Pipeline Execution
+
+![Successful Fabric Pipeline](screenshots/pipeline-success.png)
+
 ## Data Quality and Validation
 
 Validation includes:
