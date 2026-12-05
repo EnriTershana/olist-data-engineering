@@ -122,6 +122,36 @@ Validation includes:
 - Orders without associated order items are excluded from gold_sales because the table is built from order item aggregates using an inner join.
 - Delivery records are retained at order level, including orders with unavailable delivery timestamps.
 
+## Repository Structure
+
+```text
+Olist-Data-Engineering/
+│
+├── notebooks/
+│   ├── 01_Bronze_Ingestion.ipynb
+│   ├── 02_Bronze_Data_Profiling_Validation.ipynb
+│   ├── 03_Silver_Data_Transformation.ipynb
+│   ├── 04_Silver_Data_Validation.ipynb
+│   ├── 05_Gold_Data_Transformation.ipynb
+│   └── 06_Gold_Data_Validation.ipynb
+│
+├── documentation/
+│   ├── architecture.md
+│   └── data-quality.md
+│
+├── screenshots/
+│   └── pipeline-success.png
+│
+├── data/
+│
+└── README.md
+```
+
+## Project Documentation
+
+- [Architecture](documentation/architecture.md)
+- [Data Quality and Validation](documentation/data-quality.md)
+
 ## Project Outcome
 
 The project demonstrates an end-to-end data engineering workflow using Microsoft Fabric, including data ingestion, layered transformations, data quality validation, Delta Lake storage and pipeline orchestration.
