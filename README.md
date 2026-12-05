@@ -20,6 +20,8 @@ The project implements a Medallion Architecture (Bronze, Silver and Gold) to ing
 
 The project follows a three-layer Medallion Architecture.
 
+For a detailed view of the project architecture, see [Architecture Documentation](documentation/architecture.md).
+
 ### 1. Bronze Layer — Raw Data
 
 The original Olist CSV datasets are ingested into the Fabric Lakehouse and stored as Delta tables.
