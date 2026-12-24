@@ -44,7 +44,8 @@ Validation included:
 
 ### Business and transformation decisions
 
-- `gold_sales` contains 98,666 orders. Orders without order items are excluded because the table is built using an inner join.
+- `gold_sales` contains 98,199 orders. Canceled and unavailable orders are excluded, as are orders without order items.
+- `gold_products` also excludes canceled and unavailable orders. `gold_delivery` keeps all orders.
 - `gold_products` aggregates purchased quantities and revenue by product.
 - `gold_delivery` retains orders even when delivery timestamps are missing. Consequently, some delivery metrics are null.
 
