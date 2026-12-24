@@ -47,7 +47,7 @@ Data profiling and validation checks are performed, including record counts, nul
 Bronze datasets are transformed into Silver Delta tables.
 
 Processing includes:
-- Preserving and standardizing data types.
+- Preserving the data types defined during Bronze ingestion.
 - Removing exact duplicate geolocation records.
 - Creating cleaned Delta tables.
 - Validating record counts and schemas.
@@ -141,8 +141,6 @@ Olist-Data-Engineering/
 │
 ├── screenshots/
 │   └── pipeline-success.png
-│
-├── data/
 │
 └── README.md
 ```
