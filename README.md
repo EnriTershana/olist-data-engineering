@@ -121,6 +121,7 @@ Validation includes:
 - Review records were validated using the composite key (review_id, order_id), rather than review_id alone.
 - Orders without associated order items are excluded from gold_sales because the table is built from order item aggregates using an inner join.
 - Delivery records are retained at order level, including orders with unavailable delivery timestamps.
+- Canceled and unavailable orders are excluded from gold_sales and gold_products, but kept in gold_delivery.
 
 ## Repository Structure
 
