@@ -102,6 +102,15 @@ All six notebook activities completed successfully in the end-to-end pipeline ex
 
 ![Successful Fabric Pipeline](screenshots/pipeline-success.png)
 
+### Workspace
+![Fabric Workspace](screenshots/workspace.png)
+
+### Lakehouse
+![Lakehouse Tables](screenshots/lakehouse.png)
+
+### Gold Sales Preview
+![Gold Sales](screenshots/gold_sales.png)
+
 ## Data Quality and Validation
 
 Validation includes:
