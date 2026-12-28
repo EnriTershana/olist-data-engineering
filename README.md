@@ -111,6 +111,12 @@ All six notebook activities completed successfully in the end-to-end pipeline ex
 ### Gold Sales Preview
 ![Gold Sales](screenshots/gold_sales.png)
 
+## Power BI Report
+
+A one-page report built on the Gold tables, showing revenue, orders, average delivery time, top categories and payment types. Canceled and unavailable orders are excluded from the sales figures. Average delivery time uses delivered dates from all orders.
+
+![Olist Sales Report](screenshots/report.png)
+
 ## Data Quality and Validation
 
 Validation includes:
