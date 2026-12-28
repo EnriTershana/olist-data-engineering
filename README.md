@@ -129,6 +129,7 @@ Validation includes:
 - Sales calculation validation.
 - Revenue reconciliation between Silver and Gold.
 - Delivery duration checks.
+- Notebook 06 uses assert checks to stop the run if gold_sales is empty, has duplicate or canceled orders, or its revenue does not match gold_products.
 
 ## Key Data Processing Decisions
 
